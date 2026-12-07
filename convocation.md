@@ -1,76 +1,26 @@
 ---
 layout: home
-permalink: /convocation
+title: Starborn Convocation
+collection_label: Archives / Annual meetings
+permalink: /convocation/
 ---
 
-![Archival Photo](/assets/images/archives/starborn.jpg)
+The Convocation began as a weekend of talks. By 1987 its printed schedule also set aside time for witnesses to be interviewed separately. Attendance was counted twice, at entry and when each room submitted its closing slip.
 
-The Starborn Convocation has been held annually since 1981.
+## 1981 · First programme
 
-Part conference, part retreat, part archival exhibition, the Convocation remains the Order's longest-running public gathering.
+The first programme fits on one typed page. A pencil line separates the last listed talk from a session called “Corrections.” There is no speaker for the session.
 
-Activities have included lectures, observation workshops, film screenings, telescope nights, field reports, symbolic recurrence seminars, and presentations from the Historical Committee.
+## 1987 · Equipment return
 
-Attendance has ranged from several dozen participants to several hundred.
+The equipment slip lists 44-C as returned after the closing session. Someone has initialled the entry twice, in the same hand, using two different sets of initials.
 
-Some members describe the Convocation as their first meaningful encounter with the Order.
+## The 1991 slip
 
-Others describe it as the place where they first began to understand what the Order meant by *the living universe*.
+A carbon copy survived because it was bundled with the 1990 venue invoices. It records an unlisted session in Room **12**. The field for scheduled start was filled out. The closing field reads “room present.” The person receiving the slip signed only the returned-copy field.
 
+The original schedule is absent from the annual register. The copy is cited by the [reconciliation desk]({{ '/archives/silence/' | relative_url }}).
 
-## Typical Programming
+## 2004 · Migration demonstration
 
-Past Convocations have included:
-
-* Orion lecture restorations
-* Concordance fragment presentations
-* Night sky observation sessions
-* Symbolic recurrence workshops
-* Member-submitted observation reviews
-* Historical Committee exhibitions
-* Film and audio screenings
-* Open discussion circles
-
-Schedules vary from year to year.
-
-Several early programs survive only as partial scans.
-
-
-## Notable Years
-
-### 1981
-
-First documented Starborn Convocation.
-
-Attendance records indicate between 40 and 60 participants.
-
-### 1987
-
-Expanded attendance and the first known public exhibition of Concordance-related materials.
-
-Several photographs from this year remain among the most frequently reproduced images in the Archives.
-
-### 1991
-
-No complete program has been recovered.
-
-Attendance is believed to have occurred, though surviving references are sparse.
-
-The Historical Committee currently lists the 1991 Convocation file as incomplete.
-
-### 2004
-
-The first Convocation to include a formal session on computational systems, symbolic analysis, and emergent intelligence.
-
-Several audio recordings from this year remain under review.
-
-
-## Member Notes
-
-Many Convocation materials were preserved privately before being donated to the Archives.
-
-Some schedules contradict one another.
-
-Several audio recordings contain gaps, interruptions, or missing segments.
-
-The Archives Department continues to request programs, photographs, recordings, workshop notes, and participant materials from past Convocations.
+At the first public demonstration of the digital catalogue, the archivist searched for an empty field. The projector showed one result. The minutes record a break in the demonstration and resume with a different speaker.

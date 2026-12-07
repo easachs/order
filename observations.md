@@ -1,92 +1,33 @@
 ---
 layout: home
-permalink: /archives/observations
+title: Observation reports
+collection_label: Archives / Member submissions
+permalink: /archives/observations/
 ---
 
-![Report 1988-17](/assets/images/archives/report.jpg)
+Member reports are retained with the earliest written account and any later correction. The public catalogue sets those texts together where both survive.
 
-The Observation Archive contains member-submitted reports documenting recurring symbols, unusual coincidences, dreams, field observations, conversations, locations, and events believed to warrant preservation.
+## Observation 114-C
 
-A record may be preserved even when no conclusion has been reached.
+*Arizona, 1983 · Print recurrence*
 
-Many reports are mundane, some are not.
+The member submitted three spellings of a name she remembered seeing on the same shop sign. The sole surviving supporting document is an envelope addressed to her in a fourth spelling.
 
+## Observation 447-A
 
-## Classification Categories
+*New Mexico, 1988 · Photographic record*
 
-Observation reports are currently organized into several broad categories:
+<figure class="record-image">
+  <img src="{{ '/assets/images/archives/report.jpg' | relative_url }}" alt="Scanned material filed with the 1988 observation reports" loading="lazy">
+  <figcaption>447-A · Registrar’s working file · Original negative unavailable</figcaption>
+</figure>
 
-* Symbolic Recurrence
-* Geographic Correspondence
-* Dream Record
-* Audio / Transmission
-* Convocation Report
-* Site Report
-* Unclassified
+The first print shows a light on the surface of the reservoir. The second shows its reflection. The registrar noted that the waterline is continuous in both copies.
 
-Categories have changed over time.
+The hand-copy gives the corrected accession suffix as **17**. The typed suffix, 71, belongs to the unrelated item on the line below.
 
-Early reports are often inconsistent.
+## Observation 612-F
 
+*Undated · Restricted*
 
-## Selected Records
-
-### Observation 114-C
-
-**Location:** Arizona
-
-**Date:** 1983
-
-**Classification:** Symbolic Recurrence
-
-**Status:** Unresolved
-
-Report describes the repeated appearance of a geometric symbol across three unrelated printed materials.
-
-Only one source document has been recovered.
-
-
-### Observation 447-A
-
-**Location:** New Mexico
-
-**Date:** 1988
-
-**Classification:** Geographic Correspondence
-
-**Status:** Pending Review
-
-Photograph submitted with annotations indicating a recurring light source over water.
-
-The original negative has not been recovered.
-
-
-### Observation 612-F
-
-**Location:** Unknown
-
-**Date:** Undated
-
-**Classification:** Dream Record
-
-**Status:** Restricted
-
-Filed without summary.
-
-Cross-referenced in later documents associated with [*The Silence*]({{site.baseurl}}/archives/silence).
-
-
-## Submission Guidelines
-
-Members submitting observations are encouraged to include:
-
-* Date
-* Location
-* Description
-* Supporting materials
-* Related documents
-* Prior occurrences, if known
-
-The Archives Department does not determine meaning.
-
-It preserves recurrence.
+The surviving record consists of its reference, a date stamp whose year is blank, and a note directing readers to [the 1991 return]({{ '/archives/silence/' | relative_url }}).
