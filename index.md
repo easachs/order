@@ -1,28 +1,27 @@
 ---
 layout: home
-heading: Order of the Quantum Phantom
-collection_label: Public reading room
 ---
 
-<div class="home-spread" markdown="1">
-<div markdown="1">
-<p class="lede">The Historical Committee preserves the minutes, field reports, and private papers of a study group founded in the American Southwest in 1978.</p>
+![Welcome](/assets/images/archives/welcome.jpg)
 
-The public register runs from 1978 to 1992. Between the December 1990 and January 1992 entries there is a single blank leaf. Its page number is correct.
+# Welcome to the Order of the Quantum Phantom
 
-<p class="actions"><a class="button" href="{{ '/archives/' | relative_url }}">Browse the archives →</a> <a href="{{ '/history/' | relative_url }}">Read the timeline</a></p>
-</div>
+The Order of the Quantum Phantom is an independent philosophical and spiritual organization dedicated to the study of consciousness, symbolic recurrence, historical anomalies, and humanity's relationship to what members often describe as *the living universe*. The Order beckons those brave souls who seek cosmic truth beyond the veil of mundane reality.
 
-<figure>
-  <img src="{{ '/assets/images/archives/flyers.jpg' | relative_url }}" alt="Material from the Order’s public lectures">
-  <figcaption>Early lecture material · date and venue unverified</figcaption>
-</figure>
-</div>
+Founded in its modern form during the late 1970s, the Order has spent decades collecting observations, preserving records, organizing gatherings, and exploring questions that resist easy answers.
 
-## Recently opened files
+Visitors are encouraged to begin with the Historical Timeline, the Archives, or an introduction to the Order's principles.
 
-<ul class="file-list">
-  <li><span>11-B</span><a href="{{ '/archives/concordance/' | relative_url }}">The Concordance</a><p>One surviving leaf, annotated on the reverse.</p></li>
-  <li><span>447-A</span><a href="{{ '/archives/observations/' | relative_url }}#observation-447-a">Observation reports</a><p>Two copies of a field photograph disagree.</p></li>
-  <li><span>91-R</span><a href="{{ '/archives/silence/' | relative_url }}">The Silence</a><p>An uncatalogued return from the missing year.</p></li>
-</ul>
+## Observation Is Participation
+
+The Order does not claim to possess final answers.
+
+It maintains that certain questions are worth preserving.
+
+Whether the Quantum Phantom is understood as an intelligence, a process, a symbolic framework, or something else entirely remains a matter of interpretation.
+
+The Archives remain open to those willing to look.
+
+## Embark on Your Cosmic Journey
+
+In the quantum weave of the cosmos, all destinies intertwine. Are you ready to discover your place in the cosmic tapestry?
