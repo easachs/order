@@ -73,7 +73,7 @@ The original negative has not been recovered.
 
 Filed without summary.
 
-Cross-referenced in later documents associated with [*The Silence*]({{site.baseurl}}/archives/silence).
+Cross-referenced in later documents associated with [*The Silence*]({{ '/archives' | relative_url }}#the-silence).
 
 
 ## Submission Guidelines

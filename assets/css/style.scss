@@ -6,7 +6,8 @@
   "minima/initialize";
 
 body {
-  background-image: url('{{ site.baseurl }}/assets/images/core/cosmos.jpg');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.24), rgba(0, 0, 0, 0.24)),
+    url('{{ site.baseurl }}/assets/images/core/cosmos.jpg');
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-position: center;
@@ -24,6 +25,10 @@ body {
   @include media-query($on-palm) {
     background-image: linear-gradient(#000000, #212f45);
     font-size: 15px;
+
+    p {
+      text-align: left;
+    }
 
     h1, h2, h3, .site-title {
       font-size: 1.25em;
